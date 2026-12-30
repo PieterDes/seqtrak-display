@@ -3,6 +3,10 @@
 A small touch screen for the Yamaha SEQTRAK. It connects over Bluetooth, shows what the SEQTRAK is doing, and lets you
 edit synth and DX sounds in depth, without a phone or a computer.
 
+![Render of the screen in its case, standing behind the knobs of a SEQTRAK](docs/images/case.png)
+
+*Computer render of the case on a SEQTRAK, with a picture from the program on the screen.*
+
 ![Four screens: a synth sound, its filter, the DX editor and the synth editor](docs/images/overview.png)
 
 It runs on a ready-made board, the ESP32-2432S028R, so there is nothing to solder. This repository has the program, its
@@ -115,6 +119,10 @@ Control Change / Bank Select / Program Change, both over Bluetooth.
 The case stands behind KICK and SNARE and leaves all buttons and knobs free. Under the screen is a sled for the battery
 board, which slides out to the left.
 
+![Render of the back, with the battery sled under the screen and the levelling foot](docs/images/case-back.png)
+
+*Render of the back: the battery sits under the screen, the levelling foot is at the other end.*
+
 - [seqtrak-screen-case.3mf](case/seqtrak-screen-case.3mf): all five parts, laid out on the plate. Print this one.
 - [seqtrak-battery-sled.3mf](case/seqtrak-battery-sled.3mf): only the battery sled, the same as in the file above, for a reprint.
 
@@ -135,9 +143,9 @@ Print in PETG, without supports. The files suggest walls and infill for each par
 **Good to know**
 
 - Never lift the SEQTRAK by the screen.
-- The clips have been printed and fit a SEQTRAK, whose body is 25.8 mm high at the back edge. The battery sled here is an
-  improved version that has **not been printed yet**. There is room for about 23 mm from the underside of the battery board
-  to the top of the cell, so measure yours first.
+- The case has been printed, and its clips and battery sled fit. The SEQTRAK's body is 25.8 mm high at the back edge.
+- There is room for about 23 mm from the underside of the battery board to the top of the cell. Boards differ, so measure
+  yours first.
 - The strength was only estimated on a computer. The case holds a lithium cell, so look it over critically before you rely on it.
 
 ## How it works
